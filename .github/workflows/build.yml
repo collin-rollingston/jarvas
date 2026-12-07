@@ -71,7 +71,7 @@ jobs:
             fi
           } > /tmp/release-body.md
       - name: Create Draft Release
-        uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3.0.3
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           tag_name: ${{ github.ref_name }}
           draft: true
@@ -677,7 +677,7 @@ jobs:
           overwrite: true
 
       - name: Sign Windows executables with SignPath
-        uses: signpath/github-action-submit-signing-request@f6d04783b4569d051e0c80105fe66e82819d0092 # v3.0
+        uses: signpath/github-action-submit-signing-request@a2c5b60d9c75f073142b653c354b632eedce097b # v3.2
         with:
           # v3 only changed this default to the new Pipeline Connector, and other
           # projects report v3-only auth failures there (SignPath action issue #18).
@@ -757,7 +757,7 @@ jobs:
           }
 
       - name: Publish signed Windows binaries to GitHub Release
-        uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3.0.3
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           files: |
