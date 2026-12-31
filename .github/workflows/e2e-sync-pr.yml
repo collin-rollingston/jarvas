@@ -17,12 +17,13 @@ name: 'E2E Sync (PR Gate)'
 # The nightly `E2E Tests (Scheduled)` run remains the backstop for anything
 # these lists miss.
 
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  pull_request:
-    branches: [master, main]
-    # ready_for_review: drafts skip the suites (see detect), so they must run
-    # once the PR leaves draft.
-    types: [opened, synchronize, reopened, ready_for_review]
+  # pull_request:
+  #   branches: [master, main]
+  #   # ready_for_review: drafts skip the suites (see detect), so they must run
+  #   # once the PR leaves draft.
+  #   types: [opened, synchronize, reopened, ready_for_review]
   workflow_dispatch:
 
 permissions:

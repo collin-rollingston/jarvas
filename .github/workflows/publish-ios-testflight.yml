@@ -5,10 +5,12 @@ name: iOS TestFlight Publish
 # job validates and repacks that archive before the protected `ios-testflight`
 # environment can expose signing credentials to the publish job.
 
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  workflow_run:
-    workflows: ['iOS TestFlight Build on Label']
-    types: [completed]
+  workflow_dispatch:
+  # workflow_run:
+  #   workflows: ['iOS TestFlight Build on Label']
+  #   types: [completed]
 
 permissions: {}
 

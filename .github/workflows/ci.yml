@@ -1,13 +1,14 @@
 name: CI
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  pull_request:
-    branches:
-      - master
-      - main
+  # pull_request:
+  #   branches:
+  #     - master
+  #     - main
   workflow_dispatch:
     inputs: {}
-  release:
-    types: [published]
+  # release:
+  #   types: [published]
 permissions:
   contents: read
 

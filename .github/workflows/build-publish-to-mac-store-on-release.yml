@@ -1,8 +1,9 @@
 name: Mac Store Release on Release
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  push:
-    tags:
-      - v*
+  # push:
+  #   tags:
+  #     - v*
   workflow_dispatch:
     inputs:
       build_only:

@@ -1,9 +1,10 @@
 ---
 name: Close Stale Discussions
 
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 'on':
-  schedule:
-    - cron: '0 0 * * 1'
+  # schedule:
+  #   - cron: '0 0 * * 1'
   workflow_dispatch:
     inputs:
       days-before-close:

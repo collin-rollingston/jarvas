@@ -1,9 +1,11 @@
 name: Build All & Release
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  push:
-    branches: [master, release/*, test/git-actions]
-    tags:
-      - v*
+  workflow_dispatch:
+  # push:
+  #   branches: [master, release/*, test/git-actions]
+  #   tags:
+  #     - v*
 
 permissions:
   contents: write

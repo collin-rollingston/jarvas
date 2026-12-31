@@ -1,11 +1,12 @@
 name: Win Store File on Release
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  #  release:
-  #    types: [published]
-  push:
-    branches: [test/git-actions]
-    tags:
-      - v*
+  # #  release:
+  # #    types: [published]
+  # push:
+  #   branches: [test/git-actions]
+  #   tags:
+  #     - v*
   workflow_dispatch:
     inputs: {}
 

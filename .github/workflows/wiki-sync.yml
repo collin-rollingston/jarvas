@@ -1,19 +1,21 @@
 ---
 name: Wiki Update
 
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 'on':
-  pull_request:
-    branches: [master, main]
-    paths:
-      - 'docs/wiki/**'
-      - .github/workflows/wiki-sync.yml
-      - .github/annotations/wiki-lint-problem-matcher.json
-  push:
-    branches: [master, main]
-    paths:
-      - 'docs/wiki/**'
-      - .github/workflows/wiki-sync.yml
-      - .github/annotations/wiki-lint-problem-matcher.json
+  workflow_dispatch:
+  # pull_request:
+  #   branches: [master, main]
+  #   paths:
+  #     - 'docs/wiki/**'
+  #     - .github/workflows/wiki-sync.yml
+  #     - .github/annotations/wiki-lint-problem-matcher.json
+  # push:
+  #   branches: [master, main]
+  #   paths:
+  #     - 'docs/wiki/**'
+  #     - .github/workflows/wiki-sync.yml
+  #     - .github/annotations/wiki-lint-problem-matcher.json
 
 concurrency:
   group: wiki-${{ github.ref }}

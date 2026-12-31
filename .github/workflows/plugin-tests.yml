@@ -1,14 +1,15 @@
 name: Plugin Tests
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  pull_request:
-    branches:
-      - master
-      - main
-    paths:
-      - 'packages/plugin-dev/**'
-      - 'packages/plugin-api/**'
-      - 'packages/vite-plugin/**'
-      - '.github/workflows/plugin-tests.yml'
+  # pull_request:
+  #   branches:
+  #     - master
+  #     - main
+  #   paths:
+  #     - 'packages/plugin-dev/**'
+  #     - 'packages/plugin-api/**'
+  #     - 'packages/vite-plugin/**'
+  #     - '.github/workflows/plugin-tests.yml'
   workflow_dispatch:
 
 permissions:

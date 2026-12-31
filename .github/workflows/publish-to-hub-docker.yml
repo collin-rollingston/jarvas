@@ -1,9 +1,10 @@
 # inspired by: https://docs.github.com/en/actions/guides/publishing-docker-images
 name: Publish Docker image To hub.docker
 
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  release:
-    types: [published]
+  # release:
+  #   types: [published]
   workflow_dispatch:
     inputs: {}
 

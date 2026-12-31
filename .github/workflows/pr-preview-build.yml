@@ -1,12 +1,14 @@
 name: PR Preview Build
 
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  pull_request:
-    types: [opened, synchronize, reopened]
-    # No app change, nothing to preview.
-    paths-ignore:
-      - 'docs/**'
-      - '**/*.md'
+  workflow_dispatch:
+  # pull_request:
+  #   types: [opened, synchronize, reopened]
+  #   # No app change, nothing to preview.
+  #   paths-ignore:
+  #     - 'docs/**'
+  #     - '**/*.md'
 
 permissions:
   contents: read
