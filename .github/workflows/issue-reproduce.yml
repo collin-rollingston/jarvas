@@ -17,9 +17,11 @@ name: Issue Reproduce
 # CI on the draft PR waits for "Approve workflows to run" because it was
 # opened with the job token.
 
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  issues:
-    types: [labeled]
+  workflow_dispatch:
+  # issues:
+  #   types: [labeled]
 
 permissions:
   contents: write

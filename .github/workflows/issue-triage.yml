@@ -1,8 +1,10 @@
 name: Issue Triage
 
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  issues:
-    types: [opened]
+  workflow_dispatch:
+  # issues:
+  #   types: [opened]
 
 permissions:
   contents: read

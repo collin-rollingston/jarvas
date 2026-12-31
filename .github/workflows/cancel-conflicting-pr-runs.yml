@@ -3,9 +3,11 @@ name: Cancel CI of conflicting PRs
 # A PR only gains a conflict when master moves. Its in-flight runs test a merge
 # commit that can no longer be produced, and resolving the conflict pushes a
 # new commit that re-runs everything, so the old runs are wasted minutes.
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  push:
-    branches: [master]
+  workflow_dispatch:
+  # push:
+  #   branches: [master]
 
 # A newer master push re-evaluates every open PR, so older sweeps can stop.
 concurrency:

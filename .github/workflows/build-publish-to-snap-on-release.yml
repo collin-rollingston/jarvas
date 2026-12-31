@@ -1,7 +1,8 @@
 name: Publish to snap store on release
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  release:
-    types: [published]
+  # release:
+  #   types: [published]
   workflow_dispatch:
     inputs:
       tag_name:

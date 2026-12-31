@@ -1,9 +1,10 @@
 name: Create android Play Store APK
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  push:
-    branches: [master, release/*, test/git-actions]
-    tags:
-      - v*
+  # push:
+  #   branches: [master, release/*, test/git-actions]
+  #   tags:
+  #     - v*
   workflow_dispatch:
     inputs: {}
 

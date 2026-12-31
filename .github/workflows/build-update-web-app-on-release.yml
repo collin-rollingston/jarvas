@@ -1,7 +1,8 @@
 name: Web App on Release
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  release:
-    types: [published]
+  # release:
+  #   types: [published]
   workflow_dispatch:
     inputs: {}
 

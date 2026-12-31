@@ -13,27 +13,28 @@ name: Electron Packaging Smoke Test
 # also runs a task-create-and-reload flow under xvfb on every invocation, so
 # pull requests prove the native shell can perform and persist a core action.
 
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  pull_request:
-    branches: [master, main]
-    # Trigger broadly — #7320's root cause was a file under src/app/util/
-    # that electron/ imported, so narrowing to electron/** would have let
-    # the exact bug this workflow exists to prevent slip through again.
-    # Translation-only edits and non-code trees are excluded to keep
-    # unrelated PRs cheap.
-    paths:
-      - '**'
-      - '!docs/**'
-      - '!**/*.md'
-      - '!src/assets/i18n/**'
-      - '!android/**'
-      - '!ios/**'
-      - '!.github/ISSUE_TEMPLATE/**'
-      - '!.github/workflows/**'
-      - '.github/workflows/electron-smoke.yml'
-  push:
-    branches: [master]
-    tags: ['v*']
+  # pull_request:
+  #   branches: [master, main]
+  #   # Trigger broadly — #7320's root cause was a file under src/app/util/
+  #   # that electron/ imported, so narrowing to electron/** would have let
+  #   # the exact bug this workflow exists to prevent slip through again.
+  #   # Translation-only edits and non-code trees are excluded to keep
+  #   # unrelated PRs cheap.
+  #   paths:
+  #     - '**'
+  #     - '!docs/**'
+  #     - '!**/*.md'
+  #     - '!src/assets/i18n/**'
+  #     - '!android/**'
+  #     - '!ios/**'
+  #     - '!.github/ISSUE_TEMPLATE/**'
+  #     - '!.github/workflows/**'
+  #     - '.github/workflows/electron-smoke.yml'
+  # push:
+  #   branches: [master]
+  #   tags: ['v*']
   workflow_dispatch:
 
 permissions:

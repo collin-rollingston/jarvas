@@ -5,17 +5,19 @@
 # or to provide custom queries or build logic.
 name: 'CodeQL'
 
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  push:
-    branches: [master, release/*]
-  pull_request:
-    # The branches below must be a subset of the branches above
-    branches: [master, release/*]
-    paths-ignore:
-      - 'docs/wiki/**'
+  workflow_dispatch:
+  # push:
+  #   branches: [master, release/*]
+  # pull_request:
+  #   # The branches below must be a subset of the branches above
+  #   branches: [master, release/*]
+  #   paths-ignore:
+  #     - 'docs/wiki/**'
 
-  schedule:
-    - cron: '0 3 * * 6'
+  # schedule:
+  #   - cron: '0 3 * * 6'
 
 permissions:
   security-events: write

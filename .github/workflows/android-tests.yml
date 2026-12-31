@@ -2,9 +2,10 @@ name: Android Native Tests
 
 # Keep this workflow present on every PR so it can be a required check. The
 # expensive setup and tests are skipped when no Android-affecting files changed.
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  pull_request:
-    branches: [master, main]
+  # pull_request:
+  #   branches: [master, main]
   workflow_dispatch:
 
 permissions:

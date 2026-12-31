@@ -1,21 +1,22 @@
 name: Build and Push SuperSync Docker Image
 
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  push:
-    branches:
-      - master
-    paths:
-      - '.dockerignore'
-      - '.github/workflows/supersync-docker.yml'
-      - 'package.json'
-      - 'package-lock.json'
-      - 'packages/shared-schema/**'
-      - 'packages/sync-core/**'
-      - 'packages/super-sync-server/**'
-  # Publishing a release publishes `supersync:vX.Y.Z`. The run uses the workflow
-  # file at the tag, so tags cut before this job existed need a release_tag dispatch.
-  release:
-    types: [published]
+  # push:
+  #   branches:
+  #     - master
+  #   paths:
+  #     - '.dockerignore'
+  #     - '.github/workflows/supersync-docker.yml'
+  #     - 'package.json'
+  #     - 'package-lock.json'
+  #     - 'packages/shared-schema/**'
+  #     - 'packages/sync-core/**'
+  #     - 'packages/super-sync-server/**'
+  # # Publishing a release publishes `supersync:vX.Y.Z`. The run uses the workflow
+  # # file at the tag, so tags cut before this job existed need a release_tag dispatch.
+  # release:
+  #   types: [published]
   workflow_dispatch:
     inputs:
       no_cache:

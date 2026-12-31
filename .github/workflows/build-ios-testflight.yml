@@ -6,10 +6,12 @@ name: iOS TestFlight Build on Label
 # archive. publish-ios-testflight.yml runs from the default branch, validates the
 # archive, waits for protected-environment approval, then signs and uploads it.
 
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  pull_request:
-    branches: [master]
-    types: [labeled]
+  workflow_dispatch:
+  # pull_request:
+  #   branches: [master]
+  #   types: [labeled]
 
 permissions:
   contents: read

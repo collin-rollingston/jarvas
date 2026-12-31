@@ -1,12 +1,14 @@
 name: Welcome first time contributors
 
+# DISABLED: Automatic triggers disabled; manual workflow_dispatch only.
 on:
-  pull_request_target:
-    types:
-      - opened
-  issues:
-    types:
-      - opened
+  workflow_dispatch:
+  # pull_request_target:
+  #   types:
+  #     - opened
+  # issues:
+  #   types:
+  #     - opened
 
 permissions:
   issues: write
